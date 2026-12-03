@@ -16,6 +16,17 @@
   body{font-family:"Noto Sans JP","Noto Sans TC","Noto Sans CJK JP",sans-serif}
   .en{font-family:"Noto Serif JP","Noto Serif TC",Georgia,serif}
   .tr summary,.src,.row .k,.quiz .fb,.score,footer,.kicker,.say{font-family:"Noto Sans JP",sans-serif}
+  .article{line-height:2.3}
+  rt{font-size:.5em;color:var(--mute);font-family:"Noto Sans JP",sans-serif;font-weight:400}
+  .vw sup{vertical-align:super}
+  body.no-rt rt{visibility:hidden}
+  .g-intro{font-size:13.5px;color:var(--mute);margin:-4px 0 12px}
+  .gcard{border:1px solid var(--line);border-left:6px solid var(--accent);border-radius:6px;padding:12px 16px 14px;margin-bottom:12px}
+  .gh{display:flex;align-items:center;gap:8px 10px;flex-wrap:wrap;margin-bottom:6px}
+  .gh .n{font-size:13px;color:#fff;background:var(--main);border-radius:50%;width:22px;height:22px;display:inline-flex;align-items:center;justify-content:center;flex:none}
+  .gp{font-size:19px;font-weight:700;color:var(--main)}
+  .gm{font-size:15px;font-weight:700}
+  .gcard .row{line-height:2}
 </style>
 </head>
 <body>
@@ -28,16 +39,17 @@
   <div class="tools">
     <button class="btn primary" id="readAll">▶ 朗讀全文</button>
     <button class="btn" id="stopAll">■ 停止</button>
+    <button class="btn" id="rubyToggle" aria-pressed="true">あ 隱藏讀音</button>
   </div>
-  <div class="tip-hint" id="hint">滑過（手機點一下）畫線的單字可看讀音與解釋，按 🔊 聽發音。</div>
+  <div class="tip-hint" id="hint">漢字上方的小字是讀音（振り仮名）。滑過（手機點一下）畫線的單字可看解釋，按 🔊 聽發音。</div>
   <article class="article en">
-    <p>2026年12月2日に放送された音楽番組「2026FNS歌謡祭」第1夜で、島袋寛子さんと乃木坂46が「White Love」を一緒に歌いました。このコラボは<span class="vw" tabindex="0" data-i="1">話題<sup>1</sup></span>になり、ファンから大きな<span class="vw" tabindex="0" data-i="2">反響<sup>2</sup></span>がありました。</p>
+    <p>2026年12月2日に<ruby>放送<rt>ほうそう</rt></ruby>された<ruby>音楽<rt>おんがく</rt></ruby><ruby>番組<rt>ばんぐみ</rt></ruby>「2026FNS<ruby>歌謡祭<rt>かようさい</rt></ruby>」<ruby>第<rt>だい</rt></ruby>1<ruby>夜<rt>や</rt></ruby>で、<ruby>島袋<rt>しまぶくろ</rt></ruby><ruby>寛子<rt>ひろこ</rt></ruby>さんと<ruby>乃木坂<rt>のぎざか</rt></ruby>46が「White Love」を<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>歌<rt>うた</rt></ruby>いました。このコラボは<span class="vw" tabindex="0" data-i="1"><ruby>話題<rt>わだい</rt></ruby><sup>1</sup></span>になり、ファンから<ruby>大<rt>おお</rt></ruby>きな<span class="vw" tabindex="0" data-i="2"><ruby>反響<rt>はんきょう</rt></ruby><sup>2</sup></span>がありました。</p>
     <details class="tr"><summary>中文翻譯</summary><div class="tr-body">2026年12月2日播出的音樂節目「2026FNS歌謡祭」第1夜中，島袋寛子與乃木坂46一起合唱了「White Love」。這次合作在社群媒體上引發話題，粉絲也給予熱烈迴響。</div></details>
-    <p>ファンからは「青春が一気に蘇ってきた」「第2のSPEEDが出来ましたね」といった声が上がりました。昔のグループを思い出させる<span class="vw" tabindex="0" data-i="4">懐かしい<sup>4</sup></span>内容に、<span class="vw" tabindex="0" data-i="3">喜び<sup>3</sup></span>の声も多く寄せられています。</p>
+    <p>ファンからは「<ruby>青春<rt>せいしゅん</rt></ruby>が<ruby>一気<rt>いっき</rt></ruby>に<ruby>蘇<rt>よみがえ</rt></ruby>ってきた」「<ruby>第<rt>だい</rt></ruby>2のSPEEDが<ruby>出来<rt>でき</rt></ruby>ましたね」といった<ruby>声<rt>こえ</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がりました。<ruby>昔<rt>むかし</rt></ruby>のグループを<ruby>思<rt>おも</rt></ruby>い<ruby>出<rt>だ</rt></ruby>させる<span class="vw" tabindex="0" data-i="4"><ruby>懐<rt>なつ</rt></ruby>かしい<sup>4</sup></span><ruby>内容<rt>ないよう</rt></ruby>に、<span class="vw" tabindex="0" data-i="3"><ruby>喜<rt>よろこ</rt></ruby>び<sup>3</sup></span>の<ruby>声<rt>こえ</rt></ruby>も<ruby>多<rt>おお</rt></ruby>く<ruby>寄<rt>よ</rt></ruby>せられています。</p>
     <details class="tr"><summary>中文翻譯</summary><div class="tr-body">粉絲留言說「青春一下子回來了」「第二個SPEED出現了」之類的話。對於讓人想起過去團體的內容，也收到許多充滿喜悅的回應。</div></details>
-    <p>同じ日の番組では、ほかのグループも次々と<span class="vw" tabindex="0" data-i="5">披露<sup>5</sup></span>しました。ネット上でも各グループのステージについて<span class="vw" tabindex="0" data-i="6">盛り上がっている<sup>6</sup></span>投稿が続いています。</p>
+    <p><ruby>同<rt>おな</rt></ruby>じ<ruby>日<rt>ひ</rt></ruby>の<ruby>番組<rt>ばんぐみ</rt></ruby>では、ほかのグループも<ruby>次々<rt>つぎつぎ</rt></ruby>と<span class="vw" tabindex="0" data-i="5"><ruby>披露<rt>ひろう</rt></ruby><sup>5</sup></span>しました。ネット<ruby>上<rt>じょう</rt></ruby>でも<ruby>各<rt>かく</rt></ruby>グループのステージについて<span class="vw" tabindex="0" data-i="6"><ruby>盛<rt>も</rt></ruby>り<ruby>上<rt>あ</rt></ruby>がっている<sup>6</sup></span><ruby>投稿<rt>とうこう</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>いています。</p>
     <details class="tr"><summary>中文翻譯</summary><div class="tr-body">同一天的節目中，其他團體也陸續登台表演。網路上關於各團舞台的熱烈討論也持續不斷。</div></details>
-    <p>番組は12月9日にも生放送される予定で、ファンは次回も<span class="vw" tabindex="0" data-i="7">応援<sup>7</sup></span>しながら、<span class="vw" tabindex="0" data-i="8">特別<sup>8</sup></span>な夜を楽しみにしています。</p>
+    <p><ruby>番組<rt>ばんぐみ</rt></ruby>は12月9日にも<ruby>生放送<rt>なまほうそう</rt></ruby>される<ruby>予定<rt>よてい</rt></ruby>で、ファンは<ruby>次回<rt>じかい</rt></ruby>も<span class="vw" tabindex="0" data-i="7"><ruby>応援<rt>おうえん</rt></ruby><sup>7</sup></span>しながら、<span class="vw" tabindex="0" data-i="8"><ruby>特別<rt>とくべつ</rt></ruby><sup>8</sup></span>な<ruby>夜<rt>よる</rt></ruby>を<ruby>楽<rt>たの</rt></ruby>しみにしています。</p>
     <details class="tr"><summary>中文翻譯</summary><div class="tr-body">節目12月9日還會再度生播，粉絲們一邊支持偶像，一邊期待又一個特別的夜晚。</div></details>
   </article>
   <div class="summary"><div class="t">這篇在講什麼（中文摘要）</div><div>2026年12月2日FNS歌謡祭第1夜，島袋寛子與乃木坂46合唱「White Love」，社群上引發熱議，粉絲留言稱「第二個SPEED」。同一晚其他團體也陸續登台，節目將於12月9日續播。</div></div>
@@ -135,7 +147,68 @@
     </div>
   </div>
 
-  <h2><span class="no">02</span>小測驗：填空</h2>
+  <h2><span class="no">02</span>文法句型</h2>
+  <div class="g-intro">文章裡用到的 8 個句型。「接續」說明前面要接什麼形態；例句是另外寫的簡單句子，方便對照。</div>
+  <div>
+    <div class="gcard">
+      <div class="gh"><span class="n">1</span><span class="gp">V（ら）れる ＋ 名詞</span><span class="gm">被～的（被動形）</span></div>
+      <div class="row"><span class="k">接續</span><span>動詞被動形：する→される、書く→書かれる、見る→見られる</span></div>
+      <div class="row"><span class="k">文章句</span><span class="en">12月2日に<b><ruby>放送<rt>ほうそう</rt></ruby>された</b><ruby>番組<rt>ばんぐみ</rt></ruby></span></div>
+      <div class="row"><span class="k">例句</span><span><span class="en">これは<ruby>日本<rt>にほん</rt></ruby>で<b><ruby>作<rt>つく</rt></ruby>られた</b>ゲームです。</span><button class="say sm" aria-label="播放例句" data-say="これは日本で作られたゲームです。">🔊</button><br><span class="src">這是在日本做的遊戲。</span></span></div>
+      <div class="row"><span class="k">說明</span><span>動詞直接放在名詞前面修飾它，中文的「～的」不用另外翻。第 2 段的「<ruby>寄<rt>よ</rt></ruby>せられています」也是被動形（被寄來＝收到）。</span></div>
+    </div>
+    <div class="gcard">
+      <div class="gh"><span class="n">2</span><span class="gp">N ＋ になる</span><span class="gm">變成～、成為～</span></div>
+      <div class="row"><span class="k">接續</span><span>名詞／な形容詞＋になる；い形容詞去い＋くなる（<ruby>寒<rt>さむ</rt></ruby>い→<ruby>寒<rt>さむ</rt></ruby>くなる）</span></div>
+      <div class="row"><span class="k">文章句</span><span class="en">このコラボは<ruby>話題<rt>わだい</rt></ruby><b>になり</b>、…</span></div>
+      <div class="row"><span class="k">例句</span><span><span class="en"><ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>歌手<rt>かしゅ</rt></ruby><b>になりました</b>。</span><button class="say sm" aria-label="播放例句" data-say="彼女は歌手になりました。">🔊</button><br><span class="src">她成為了歌手。</span></span></div>
+      <div class="row"><span class="k">說明</span><span>「なり、」是連用形，用來把兩句接起來，意思跟「なって、」一樣，比較書面。</span></div>
+    </div>
+    <div class="gcard">
+      <div class="gh"><span class="n">3</span><span class="gp">「…」といった N</span><span class="gm">像「…」這樣的～</span></div>
+      <div class="row"><span class="k">接續</span><span>舉例的內容（名詞或引用句）＋といった＋名詞</span></div>
+      <div class="row"><span class="k">文章句</span><span class="en">「<ruby>第<rt>だい</rt></ruby>2のSPEEDが<ruby>出来<rt>でき</rt></ruby>ましたね」<b>といった</b><ruby>声<rt>こえ</rt></ruby></span></div>
+      <div class="row"><span class="k">例句</span><span><span class="en">ラーメンやすし<b>といった</b><ruby>日本<rt>にほん</rt></ruby><ruby>料理<rt>りょうり</rt></ruby>が<ruby>好<rt>す</rt></ruby>きです。</span><button class="say sm" aria-label="播放例句" data-say="ラーメンやすしといった日本料理が好きです。">🔊</button><br><span class="src">我喜歡拉麵、壽司這類的日本料理。</span></span></div>
+      <div class="row"><span class="k">說明</span><span>新聞很常用：列出幾個例子，表示「還有其他類似的」。</span></div>
+    </div>
+    <div class="gcard">
+      <div class="gh"><span class="n">4</span><span class="gp">V ＋ させる</span><span class="gm">讓～、使～（使役形）</span></div>
+      <div class="row"><span class="k">接續</span><span>五段：ない形＋せる（<ruby>読<rt>よ</rt></ruby>む→<ruby>読<rt>よ</rt></ruby>ませる）；一段：去る＋させる（<ruby>見<rt>み</rt></ruby>る→<ruby>見<rt>み</rt></ruby>させる）；する→させる</span></div>
+      <div class="row"><span class="k">文章句</span><span class="en"><ruby>昔<rt>むかし</rt></ruby>のグループを<ruby>思<rt>おも</rt></ruby>い<ruby>出<rt>だ</rt></ruby><b>させる</b><ruby>内容<rt>ないよう</rt></ruby></span></div>
+      <div class="row"><span class="k">例句</span><span><span class="en">この<ruby>歌<rt>うた</rt></ruby>は<ruby>夏<rt>なつ</rt></ruby>を<ruby>思<rt>おも</rt></ruby>い<ruby>出<rt>だ</rt></ruby><b>させます</b>。</span><button class="say sm" aria-label="播放例句" data-say="この歌は夏を思い出させます。">🔊</button><br><span class="src">這首歌讓人想起夏天。</span></span></div>
+      <div class="row"><span class="k">說明</span><span>「思い出す」（想起）→「思い出させる」（讓人想起）。</span></div>
+    </div>
+    <div class="gcard">
+      <div class="gh"><span class="n">5</span><span class="gp">V ＋ ている</span><span class="gm">正在～／一直處於～的狀態</span></div>
+      <div class="row"><span class="k">接續</span><span>動詞て形＋いる（<ruby>続<rt>つづ</rt></ruby>く→<ruby>続<rt>つづ</rt></ruby>いている）</span></div>
+      <div class="row"><span class="k">文章句</span><span class="en"><ruby>投稿<rt>とうこう</rt></ruby>が<ruby>続<rt>つづ</rt></ruby><b>いています</b>。</span></div>
+      <div class="row"><span class="k">例句</span><span><span class="en"><ruby>今<rt>いま</rt></ruby>、<ruby>音楽<rt>おんがく</rt></ruby>を<ruby>聞<rt>き</rt></ruby><b>いています</b>。</span><button class="say sm" aria-label="播放例句" data-say="今、音楽を聞いています。">🔊</button><br><span class="src">我現在正在聽音樂。</span></span></div>
+      <div class="row"><span class="k">說明</span><span>文章中「<ruby>盛<rt>も</rt></ruby>り<ruby>上<rt>あ</rt></ruby>がっている」「<ruby>楽<rt>たの</rt></ruby>しみにしています」也是這個句型。</span></div>
+    </div>
+    <div class="gcard">
+      <div class="gh"><span class="n">6</span><span class="gp">V（辭書形）＋ 予定だ</span><span class="gm">預定～、打算～</span></div>
+      <div class="row"><span class="k">接續</span><span>動詞辭書形／名詞の＋<ruby>予定<rt>よてい</rt></ruby>だ</span></div>
+      <div class="row"><span class="k">文章句</span><span class="en">12月9日にも<ruby>生放送<rt>なまほうそう</rt></ruby>される<b><ruby>予定<rt>よてい</rt></ruby>で</b>、…</span></div>
+      <div class="row"><span class="k">例句</span><span><span class="en"><ruby>来週<rt>らいしゅう</rt></ruby>、<ruby>東京<rt>とうきょう</rt></ruby>へ<ruby>行<rt>い</rt></ruby>く<b><ruby>予定<rt>よてい</rt></ruby>です</b>。</span><button class="say sm" aria-label="播放例句" data-say="来週、東京へ行く予定です。">🔊</button><br><span class="src">我下週預定去東京。</span></span></div>
+      <div class="row"><span class="k">說明</span><span>「予定で、」是「予定だ」的て形，用來接下一句。</span></div>
+    </div>
+    <div class="gcard">
+      <div class="gh"><span class="n">7</span><span class="gp">V（ます形）＋ ながら</span><span class="gm">一邊～一邊～</span></div>
+      <div class="row"><span class="k">接續</span><span>動詞ます形去ます＋ながら（<ruby>聞<rt>き</rt></ruby>きます→<ruby>聞<rt>き</rt></ruby>きながら）</span></div>
+      <div class="row"><span class="k">文章句</span><span class="en"><ruby>次回<rt>じかい</rt></ruby>も<ruby>応援<rt>おうえん</rt></ruby>し<b>ながら</b>、…</span></div>
+      <div class="row"><span class="k">例句</span><span><span class="en"><ruby>音楽<rt>おんがく</rt></ruby>を<ruby>聞<rt>き</rt></ruby>き<b>ながら</b><ruby>勉強<rt>べんきょう</rt></ruby>します。</span><button class="say sm" aria-label="播放例句" data-say="音楽を聞きながら勉強します。">🔊</button><br><span class="src">我一邊聽音樂一邊讀書。</span></span></div>
+      <div class="row"><span class="k">說明</span><span>兩個動作同時進行，主要的動作放在後面。</span></div>
+    </div>
+    <div class="gcard">
+      <div class="gh"><span class="n">8</span><span class="gp">N ＋ を楽しみにしている</span><span class="gm">期待～、很期待～</span></div>
+      <div class="row"><span class="k">接續</span><span>名詞＋を<ruby>楽<rt>たの</rt></ruby>しみにしている／している</span></div>
+      <div class="row"><span class="k">文章句</span><span class="en"><ruby>特別<rt>とくべつ</rt></ruby>な<ruby>夜<rt>よる</rt></ruby><b>を<ruby>楽<rt>たの</rt></ruby>しみにしています</b>。</span></div>
+      <div class="row"><span class="k">例句</span><span><span class="en"><ruby>来月<rt>らいげつ</rt></ruby>のライブ<b>を<ruby>楽<rt>たの</rt></ruby>しみにしています</b>。</span><button class="say sm" aria-label="播放例句" data-say="来月のライブを楽しみにしています。">🔊</button><br><span class="src">我很期待下個月的演唱會。</span></span></div>
+      <div class="row"><span class="k">說明</span><span>追星超常用！也常說「<ruby>楽<rt>たの</rt></ruby>しみ！」或「<ruby>楽<rt>たの</rt></ruby>しみにしてます」。</span></div>
+    </div>
+  </div>
+
+  <h2><span class="no">03</span>小測驗：填空</h2>
   <div class="quiz">
     <ol class="en" id="quiz">
       <li data-a="1" data-form="話題">このコラボはSNSで大きな___になりました。<select aria-label="第 1 題"><option value="">— 選 —</option><option value="1">話題</option><option value="2">反響</option><option value="3">喜び</option><option value="4">懐かしい</option><option value="5">披露</option><option value="6">盛り上がる</option><option value="7">応援</option><option value="8">特別</option></select><span class="fb"></span></li>
@@ -153,5 +226,15 @@
 
 <script type="application/json" id="data">{"date":"2026-12-03","title":"島袋寛子×乃木坂46「White Love」に反響","article":["2026年12月2日に放送された音楽番組「2026FNS歌謡祭」第1夜で、島袋寛子さんと乃木坂46が「White Love」を一緒に歌いました。このコラボは{1|話題}になり、ファンから大きな{2|反響}がありました。","ファンからは「青春が一気に蘇ってきた」「第2のSPEEDが出来ましたね」といった声が上がりました。昔のグループを思い出させる{4|懐かしい}内容に、{3|喜び}の声も多く寄せられています。","同じ日の番組では、ほかのグループも次々と{5|披露}しました。ネット上でも各グループのステージについて{6|盛り上がっている}投稿が続いています。","番組は12月9日にも生放送される予定で、ファンは次回も{7|応援}しながら、{8|特別}な夜を楽しみにしています。"],"words":[{"word":"話題","kk":"わだい","pos":"名詞","zh":"話題","def":"多くの人が関心を持って話している事柄。"},{"word":"反響","kk":"はんきょう","pos":"名詞","zh":"反響、迴響","def":"発表や出来事に対して、人々が見せる反応。"},{"word":"喜び","kk":"よろこび","pos":"名詞","zh":"喜悅","def":"うれしいと感じる気持ち。"},{"word":"懐かしい","kk":"なつかしい","pos":"形容詞","zh":"令人懷念的","def":"昔のことを思い出して、なつかしく感じるようす。"},{"word":"披露","kk":"ひろう","pos":"名詞・サ変","zh":"公開表演、展示","def":"人前で芸や歌などを見せること。"},{"word":"盛り上がる","kk":"もりあがる","pos":"動詞","zh":"熱鬧起來、氣氛熱烈","def":"人々の気分が高まり、にぎやかになる。"},{"word":"応援","kk":"おうえん","pos":"名詞・サ変","zh":"支持、加油","def":"力を貸して、はげますこと。"},{"word":"特別","kk":"とくべつ","pos":"形容動詞","zh":"特別的","def":"ほかと違って、ふつうではないようす。"}],"quiz":[{"q":"このコラボはSNSで大きな___になりました。","a":1},{"q":"同じ日の番組では、ほかのグループも次々と___しました。","a":5},{"q":"ネットではステージの話で大きく___いる投稿が多いです。","a":6,"form":"盛り上がって"},{"q":"ファンは次回も___しながら、番組を待っています。","a":7}]}</script>
 <script src="../assets/day.js?v=1"></script>
+<script>
+(function(){
+  var b = document.getElementById('rubyToggle');
+  b.onclick = function(){
+    var off = document.body.classList.toggle('no-rt');
+    b.textContent = off ? 'あ 顯示讀音' : 'あ 隱藏讀音';
+    b.setAttribute('aria-pressed', String(!off));
+  };
+})();
+</script>
 </body>
 </html>
