@@ -15,12 +15,20 @@
          || vs.find(v => /ja[-_]JP/i.test(v.lang)) || vs[0] || null;
   }
   if(synth){ pickVoice(); synth.onvoiceschanged = pickVoice; }
+  // Chrome bug: speak() right after cancel() is often silent, and an utterance
+  // that gets garbage-collected stops mid-way. Keep a reference, wait a tick
+  // after cancel(), and resume() in case the engine got stuck paused.
+  let curU = null, speakT = null;
   function speak(text, rate){
     if(!synth){ alert('這個瀏覽器不支援語音播放'); return; }
+    clearTimeout(speakT);
+    const busy = synth.speaking || synth.pending;
     synth.cancel();
     const u = new SpeechSynthesisUtterance(text);
     u.lang = 'ja-JP'; if(voice) u.voice = voice; u.rate = rate || 0.9;
-    synth.speak(u);
+    u.onend = u.onerror = () => { if(curU === u) curU = null; };
+    curU = u;
+    speakT = setTimeout(() => { synth.resume(); synth.speak(u); }, busy ? 120 : 30);
   }
   document.addEventListener('click', e => {
     const b = e.target.closest('[data-say]');
@@ -28,7 +36,7 @@
   });
   if(!synth){ $('readAll').style.display='none'; $('stopAll').style.display='none'; }
   $('readAll').onclick = () => speak(D.title + '. ' + D.article.map(p => p.replace(/\{\d+\|([^}]+)\}/g,'$1')).join(' '), 0.95);
-  $('stopAll').onclick = () => synth && synth.cancel();
+  $('stopAll').onclick = () => { clearTimeout(speakT); synth && synth.cancel(); };
 
   /* ---------- popover ---------- */
   const pop = $('pop'); let cur = null, hideT = null;
